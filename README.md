@@ -35,7 +35,7 @@ git submodule update --remote --merge
    - `./sync.py -c` / `--check`：只讀驗證 `README.md` 所有技能路徑是否存在且含 `SKILL.md`，並檢查目標目錄是否有指向本 repo 的失效或過期軟連結（異常時回傳 exit code `1`）。
 
 
-## Skills 列表 (共 47 個精選項目)
+## Skills 列表 (共 48 個精選項目)
 
 ### 🛠 工程與開發
 
@@ -45,6 +45,7 @@ git submodule update --remote --merge
 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | `andrej-karpathy-skills/skills/karpathy-guidelines` | 源自 Andrej Karpathy 對 LLM 編程缺陷觀察的行為準則 —— 著重編碼前思考、極簡主義（Simplicity First）與精準修改（Surgical Changes） |
 | [claude-skills](https://github.com/anthropics/skills) | `claude-skills/skills` | Anthropic 官方 Claude 技能庫 —— 包含文件處理（docx/pdf/pptx/xlsx）、MCP Builder、Web Artifacts、前端設計與測試等 19 個官方生產級技能 |
 | [cx](https://github.com/ind-igo/cx) | `cx/skills/cx` | 語意程式碼導航工具 —— 透過概覽、符號定義與參照追蹤探索大型程式碼庫，節省 Token 並加速架構理解 |
+| [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | `elephant-goldfish-model/skills` | Google 的軟體設計與審查技能集，涵蓋需求探索、規格起草、獨立審查與文件落差檢查。上游建議安裝完整 EGM 外掛，以載入審查提示與文件標準 |
 | [go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines) | `go-modern-guidelines/plugin/skills/use-modern-go` | JetBrains 官方現代 Go 語言指南技能 —— 根據專案 Go 版本引導 Agent 撰寫符合 Go 1.0~1.27 最新慣用語法與標準庫特性的現代化程式碼 |
 | [mattpocock-skills](https://github.com/mattpocock/skills) | `mattpocock-skills/skills` | Matt Pocock 的「Skills For Real Engineers」—— 可組合的小型技能（grill-me、TDD、domain modeling、code review、wayfinder） |
 | [ponytail](https://github.com/DietrichGebert/ponytail) | `ponytail/skills` | 懶惰資深工程師技能 —— 少寫 ~54% 程式碼，保留所有安全防護，使用 YAGNI 階梯（native > stdlib > dep > one line > minimum） |

@@ -182,3 +182,7 @@
 	path = hermes-agent
 	url = https://github.com/NousResearch/hermes-agent.git
 	branch = main
+[submodule "elephant-goldfish-model"]
+	path = elephant-goldfish-model
+	url = https://github.com/google/elephant-goldfish-model
+	branch = main
