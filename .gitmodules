@@ -194,3 +194,7 @@
 	path = fabricioctelles-skills
 	url = https://github.com/fabricioctelles/skills.git
 	branch = main
+[submodule "last30days-skill"]
+	path = last30days-skill
+	url = https://github.com/mvanhorn/last30days-skill.git
+	branch = main

@@ -35,7 +35,7 @@ git submodule update --remote --merge
    - `./sync.py -c` / `--check`：只讀驗證 `README.md` 所有技能路徑是否存在且含 `SKILL.md`，並檢查目標目錄是否有指向本 repo 的失效或過期軟連結（異常時回傳 exit code `1`）。
 
 
-## Skills 列表 (共 52 個精選項目)
+## Skills 列表 (共 53 個精選項目)
 
 ### 🛠 工程與開發
 
@@ -103,6 +103,7 @@ git submodule update --remote --merge
 | [anysearch-skill](https://github.com/anysearch-ai/anysearch-skill) | `anysearch-skill` | 統一即時搜尋引擎技能 —— 支援通用網路搜尋、垂直領域搜尋、平行批次搜尋與完整網頁內容擷取 |
 | [book-to-skill](https://github.com/virgiliojr94/book-to-skill) | `book-to-skill` | 將技術書籍（PDF/EPUB/DOCX）轉為 on-demand agent 技能，節省 24–51× tokens |
 | [graphify](https://github.com/Graphify-Labs/graphify) | `graphify/graphify` | 將程式碼庫、文件、SQL 與配置轉化為可查詢的知識圖譜 —— 本地確定性 AST 解析、每條邊緣皆具語意說明、無須向量資料庫，降低 Agent 達 80% Token 消耗 |
+| [last30days-skill](https://github.com/mvanhorn/last30days-skill) | `last30days-skill/skills/last30days` | 多平台近 30 天社群即時研究引擎 —— 並行檢索 Reddit、HN、Polymarket、GitHub、YouTube（yt-dlp）、X 等並以真實互動熱度排序彙整，支援宿主原生搜尋（`LAST30DAYS_NATIVE_SEARCH=1`） |
 | [llm-wiki-skill](https://github.com/lewislulu/llm-wiki-skill) | `llm-wiki-skill/llm-wiki` | 建立與維護 Karpathy 風格的 LLM Markdown 知識庫（編譯原始資料、語意交叉連結、健康檢查與 Obsidian/Web 審計反饋） |
 | [obsidian-skills](https://github.com/kepano/obsidian-skills) | `obsidian-skills/plugins/obsidian/skills` | kepano 的 Obsidian agent 技能：obsidian-markdown、obsidian-bases、json-canvas、obsidian-cli、obsidian-headless、defuddle、knap |
 | [qmd](https://github.com/wei840222/qmd) | `qmd/skills/qmd` | 本地 Markdown 知識庫、文件與筆記搜尋引擎 —— 透過 BM25、中文斷詞與 AST 切塊進行檢索與 MCP 整合 |
