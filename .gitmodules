@@ -198,3 +198,7 @@
 	path = last30days-skill
 	url = https://github.com/mvanhorn/last30days-skill.git
 	branch = main
+[submodule "alpaca-skills"]
+	path = alpaca-skills
+	url = https://github.com/alpacahq/alpaca-skills.git
+	branch = main

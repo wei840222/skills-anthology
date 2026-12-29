@@ -35,7 +35,7 @@ git submodule update --remote --merge
    - `./sync.py -c` / `--check`：只讀驗證 `README.md` 所有技能路徑是否存在且含 `SKILL.md`，並檢查目標目錄是否有指向本 repo 的失效或過期軟連結（異常時回傳 exit code `1`）。
 
 
-## Skills 列表 (共 53 個精選項目)
+## Skills 列表 (共 54 個精選項目)
 
 ### 🛠 工程與開發
 
@@ -113,6 +113,7 @@ git submodule update --remote --merge
 
 | Skill | 技能路徑 | 說明 |
 |-------|----------|------|
+| [alpaca-skills](https://github.com/alpacahq/alpaca-skills) | `alpaca-skills/skills` | Alpaca 官方 Trading API 與 Broker API 技能庫 —— 涵蓋歷史回測、模擬與選擇權交易、帳戶開戶（KYC）、資金調撥、代客下單、行情與 SSE 事件等 16 個技能 |
 | [emo](https://github.com/wei840222/emo) | `emo/skills/emo` | Emoji 情緒分析 CLI 工具 —— 計算情緒加權分數、情緒強度、極性衝突與時間軸情緒演進 |
 | [humanizer](https://github.com/blader/humanizer) | `humanizer` | 去除 AI 生成寫作痕跡技能 —— 偵測並移除過度對稱、說教語氣、套話與 AI 慣用句型，讓輸出更自然擬真 |
 | [kubernetes-skill](https://github.com/LukasNiessen/kubernetes-skill) | `kubernetes-skill` | 生產級 Kubernetes 技能，以 failure-mode-first 工作流防止幻覺 |
